@@ -1,0 +1,16 @@
+.pmContainer {
+    display: flex;
+}
+
+.plContainer {
+    display: flex;
+    width: 30%;
+    background-color: black;
+    flex-direction: column;
+
+    a {
+        color: white;
+        text-decoration: none;
+        margin: 5px;
+    }
+}
